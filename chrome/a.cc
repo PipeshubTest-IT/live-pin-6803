@@ -1,1 +1,1 @@
-int a() { return 1; }
+int a() { return 100; } // release/a
